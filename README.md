@@ -203,12 +203,17 @@ Ultrasonic does not bundle API keys for AI, Last.fm, Supabase or other third-par
 
 Ultrasonic is free software licensed under the **[GNU General Public License v3.0](LICENSE)**. If you redistribute or modify the app, keep the license and the copyright notices in the source files.
 
-It is a continuation/rebrand built on open-source work from the Android music community, including:
+It is a continuation/rebrand built on the open-source work of the Android music community:
 
-- [InnerTune](https://github.com/z-huang/InnerTune) and the broader InnerTune/ViVi Music lineage (YouTube Music client, UI foundations)
-- [NewPipeExtractor](https://github.com/TeamNewPipe/NewPipeExtractor) (streaming extraction)
-- [Kyant0/backdrop](https://github.com/Kyant0/backdrop) (Liquid Glass backdrop rendering, vendored under `ui/component/backdrop/`)
-- The upstream [Ultrasonic](https://github.com/vortexapps67/Ultrasonic) project and its contributors
+- **BeatWave** — the app's direct rebrand predecessor and its Liquid Glass music player codebase
+- **LastWave** — parent project contributing the core music player architecture and Last.fm integration framework
+- **BigWave** — parent project contributing advanced streaming patterns and integrations (Spotify, JioSaavn, Tidal)
+- [InnerTune](https://github.com/z-huang/InnerTune), [vivi-music](https://github.com/vivizzz007/vivi-music) and [CONVX](https://github.com/cosmictaserdev-creator/Convx) — YouTube Music client, UI and player lineage
+- [NewPipeExtractor](https://github.com/TeamNewPipe/NewPipeExtractor) — streaming extraction
+- [Kyant0/backdrop](https://github.com/Kyant0/backdrop) — Liquid Glass backdrop rendering (vendored under `ui/component/backdrop/`)
+- [Better Lyrics](https://github.com/better-lyrics/better-lyrics), [SimpMusic](https://github.com/maxrave-dev/SimpMusic) and [YouLyPlus](https://github.com/ibratabian17/YouLyPlus) — synced lyrics providers and styling
+- [Monochrome](https://github.com/monochrome-music/monochrome) — animated visualizer canvas inspiration
+- The upstream [Ultrasonic](https://github.com/vortexapps67/Ultrasonic) project and all contributors
 - All third-party libraries listed in `gradle/libs.versions.toml`
 
 Ultrasonic is not affiliated with, endorsed by, or sponsored by YouTube, Google, Spotify, JioSaavn, Tidal, Last.fm or any other service it integrates with. Those names are trademarks of their respective owners.
