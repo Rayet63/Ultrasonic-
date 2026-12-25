@@ -206,8 +206,7 @@ Ultrasonic is free software licensed under the **[GNU General Public License v3.
 It is a continuation/rebrand built on the open-source work of the Android music community:
 
 - **BeatWave** — the app's direct rebrand predecessor and its Liquid Glass music player codebase
-- **LastWave** — parent project contributing the core music player architecture and Last.fm integration framework
-- **BigWave** — parent project contributing advanced streaming patterns and integrations (Spotify, JioSaavn, Tidal)
+- **LastWave** — previous parent project in the app's lineage
 - [InnerTune](https://github.com/z-huang/InnerTune), [vivi-music](https://github.com/vivizzz007/vivi-music) and [CONVX](https://github.com/cosmictaserdev-creator/Convx) — YouTube Music client, UI and player lineage
 - [NewPipeExtractor](https://github.com/TeamNewPipe/NewPipeExtractor) — streaming extraction
 - [Kyant0/backdrop](https://github.com/Kyant0/backdrop) — Liquid Glass backdrop rendering (vendored under `ui/component/backdrop/`)
