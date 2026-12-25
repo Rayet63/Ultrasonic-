@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 GitHub Discussions
+    url: https://github.com/Rayet63/Ultrasonic-/discussions
+    about: Ask questions, share ideas and discuss the app.
+  - name: 🔒 Security Vulnerability
+    url: https://github.com/Rayet63/Ultrasonic-/security/policy
+    about: Please report security issues privately through GitHub Security Advisories.

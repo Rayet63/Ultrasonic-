@@ -1,0 +1,4 @@
+{
+  "description": "Ultrasonic 1.0.3 — Faster stream preparation, shared playback requests, full Ultrasonic identity, and stability updates.",
+  "sections": [{"title": "Playback and identity", "items": ["Next and previous tracks are prepared in the background.", "Concurrent playback requests share one in-flight stream resolution.", "Ultrasonic branding and the edge-to-edge orb artwork are applied throughout the app."]}]
+}
