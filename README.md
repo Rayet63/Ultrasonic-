@@ -203,7 +203,7 @@ Ultrasonic does not bundle API keys for AI, Last.fm, Supabase or other third-par
 
 Ultrasonic is free software licensed under the **[GNU General Public License v3.0](LICENSE)**. If you redistribute or modify the app, keep the license and the copyright notices in the source files.
 
-Ultrasonic is not a rebrand of any single project — it is the best of both worlds, a hybrid bringing together its two parent projects with equal contribution:
+Ultrasonic is an app that brings the best features of both BeatWave and LastWave together in one single app — a hybrid with equal contribution from both parent projects, not a rebrand:
 
 - **BeatWave** — parent project; contributed its Liquid Glass UI, YouTube Music streaming client, playback features and synced-lyrics experience
 - **LastWave** — parent project; contributed the core music player architecture, library foundation, Last.fm integration and UI/UX patterns
