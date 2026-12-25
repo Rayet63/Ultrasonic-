@@ -203,10 +203,9 @@ Ultrasonic does not bundle API keys for AI, Last.fm, Supabase or other third-par
 
 Ultrasonic is free software licensed under the **[GNU General Public License v3.0](LICENSE)**. If you redistribute or modify the app, keep the license and the copyright notices in the source files.
 
-It is a continuation/rebrand built on the open-source work of the Android music community:
+It builds on open-source work from the Android music community. Its two parent projects, **BeatWave** and **LastWave**, contributed equally to Ultrasonic's codebase and features.
 
-- **BeatWave** — the app's direct rebrand predecessor and its Liquid Glass music player codebase
-- **LastWave** — previous parent project in the app's lineage
+- **BeatWave** and **LastWave** — the two parent projects behind Ultrasonic, with equal contribution
 - [InnerTune](https://github.com/z-huang/InnerTune), [vivi-music](https://github.com/vivizzz007/vivi-music) and [CONVX](https://github.com/cosmictaserdev-creator/Convx) — YouTube Music client, UI and player lineage
 - [NewPipeExtractor](https://github.com/TeamNewPipe/NewPipeExtractor) — streaming extraction
 - [Kyant0/backdrop](https://github.com/Kyant0/backdrop) — Liquid Glass backdrop rendering (vendored under `ui/component/backdrop/`)
