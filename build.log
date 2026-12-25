@@ -1,0 +1,1110 @@
+Downloading https://services.gradle.org/distributions/gradle-9.4.1-bin.zip
+.............10%.............20%.............30%.............40%.............50%.............60%..............70%.............80%.............90%.............100%
+
+Welcome to Gradle 9.4.1!
+
+Here are the highlights of this release:
+ - Java 26 support
+ - Non-class-based JVM tests
+ - Enhanced console progress bar
+
+For more details see https://docs.gradle.org/9.4.1/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.4.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Calculating task graph as no cached configuration is available for tasks: assembleUniversalGmsRelease
+
+> Configure project :app
+WARNING: The option setting 'android.newDsl=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: API 'applicationVariants' is obsolete and has been replaced with 'AndroidComponentsExtension'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+The legacy variant API is disabled by default in AGP 9.0, but can be re-enabled by adding 
+    android.newDsl=false
+to this project's gradle.properties file.
+For more information, see http://developer.android.com/build/r/new-dsl.
+
+To determine what is calling applicationVariants, use -Pandroid.debug.obsoleteApi=true on the command line to display more information.
+WARNING: API 'testVariants' is obsolete and has been replaced with 'AndroidComponentsExtension'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+The legacy variant API is disabled by default in AGP 9.0, but can be re-enabled by adding 
+    android.newDsl=false
+to this project's gradle.properties file.
+For more information, see http://developer.android.com/build/r/new-dsl.
+
+To determine what is calling testVariants, use -Pandroid.debug.obsoleteApi=true on the command line to display more information.
+WARNING: API 'unitTestVariants' is obsolete and has been replaced with 'AndroidComponentsExtension'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+The legacy variant API is disabled by default in AGP 9.0, but can be re-enabled by adding 
+    android.newDsl=false
+to this project's gradle.properties file.
+For more information, see http://developer.android.com/build/r/new-dsl.
+
+To determine what is calling unitTestVariants, use -Pandroid.debug.obsoleteApi=true on the command line to display more information.
+w: file:///home/runner/work/Ultrasonic-/Ultrasonic-/app/build.gradle.kts:39:1: 'fun Project.android(configure: Action<BaseAppModuleExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.ApplicationExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+
+> Configure project :artistvideo
+w: file:///home/runner/work/Ultrasonic-/Ultrasonic-/artistvideo/build.gradle.kts:7:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+
+> Configure project :betterlyrics
+w: file:///home/runner/work/Ultrasonic-/Ultrasonic-/betterlyrics/build.gradle.kts:6:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+
+> Configure project :innertube
+w: file:///home/runner/work/Ultrasonic-/Ultrasonic-/innertube/build.gradle.kts:6:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+
+> Configure project :jiosaavn
+w: file:///home/runner/work/Ultrasonic-/Ultrasonic-/jiosaavn/build.gradle.kts:6:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+
+> Configure project :kugou
+w: file:///home/runner/work/Ultrasonic-/Ultrasonic-/kugou/build.gradle.kts:6:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+
+> Configure project :lastfm
+w: file:///home/runner/work/Ultrasonic-/Ultrasonic-/lastfm/build.gradle.kts:6:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+
+> Configure project :lrclib
+w: file:///home/runner/work/Ultrasonic-/Ultrasonic-/lrclib/build.gradle.kts:6:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+
+> Configure project :musixmatchlyrics
+w: file:///home/runner/work/Ultrasonic-/Ultrasonic-/musixmatchlyrics/build.gradle.kts:6:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+
+> Configure project :paxsenixlyrics
+w: file:///home/runner/work/Ultrasonic-/Ultrasonic-/paxsenixlyrics/build.gradle.kts:6:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+
+> Configure project :shazamkit
+w: file:///home/runner/work/Ultrasonic-/Ultrasonic-/shazamkit/build.gradle.kts:6:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+
+> Configure project :simpmusic
+w: file:///home/runner/work/Ultrasonic-/Ultrasonic-/simpmusic/build.gradle.kts:6:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+
+> Configure project :spine
+w: file:///home/runner/work/Ultrasonic-/Ultrasonic-/spine/build.gradle.kts:6:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+
+> Configure project :spotify
+w: file:///home/runner/work/Ultrasonic-/Ultrasonic-/spotify/build.gradle.kts:6:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+
+> Configure project :youlyplus
+w: file:///home/runner/work/Ultrasonic-/Ultrasonic-/youlyplus/build.gradle.kts:6:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+
+> Task :canvas:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :applecanvas:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :vivimusiccanvas:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :vivimusiccanvas:processResources NO-SOURCE
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preUniversalGmsReleaseBuild UP-TO-DATE
+> Task :applecanvas:processResources NO-SOURCE
+> Task :canvas:processResources NO-SOURCE
+> Task :betterlyrics:preBuild UP-TO-DATE
+> Task :betterlyrics:preReleaseBuild UP-TO-DATE
+> Task :artistvideo:preBuild UP-TO-DATE
+> Task :artistvideo:preReleaseBuild UP-TO-DATE
+> Task :artistvideo:mergeReleaseJniLibFolders
+> Task :app:mergeUniversalGmsReleaseJniLibFolders
+> Task :betterlyrics:mergeReleaseJniLibFolders
+> Task :innertube:preBuild UP-TO-DATE
+> Task :innertube:preReleaseBuild UP-TO-DATE
+> Task :betterlyrics:mergeReleaseNativeLibs NO-SOURCE
+> Task :artistvideo:mergeReleaseNativeLibs NO-SOURCE
+> Task :innertube:mergeReleaseJniLibFolders
+> Task :innertube:mergeReleaseNativeLibs NO-SOURCE
+> Task :artistvideo:copyReleaseJniLibsProjectOnly
+> Task :jiosaavn:preBuild UP-TO-DATE
+> Task :jiosaavn:preReleaseBuild UP-TO-DATE
+> Task :betterlyrics:copyReleaseJniLibsProjectOnly
+> Task :kugou:preBuild UP-TO-DATE
+> Task :kugou:preReleaseBuild UP-TO-DATE
+> Task :innertube:copyReleaseJniLibsProjectOnly
+> Task :lastfm:preBuild UP-TO-DATE
+> Task :lastfm:preReleaseBuild UP-TO-DATE
+> Task :jiosaavn:mergeReleaseJniLibFolders
+> Task :lastfm:mergeReleaseJniLibFolders
+> Task :kugou:mergeReleaseJniLibFolders
+> Task :jiosaavn:mergeReleaseNativeLibs NO-SOURCE
+> Task :lastfm:mergeReleaseNativeLibs NO-SOURCE
+> Task :kugou:mergeReleaseNativeLibs NO-SOURCE
+> Task :lastfm:copyReleaseJniLibsProjectOnly
+> Task :jiosaavn:copyReleaseJniLibsProjectOnly
+> Task :musixmatchlyrics:preBuild UP-TO-DATE
+> Task :musixmatchlyrics:preReleaseBuild UP-TO-DATE
+> Task :kugou:copyReleaseJniLibsProjectOnly
+> Task :lrclib:preBuild UP-TO-DATE
+> Task :lrclib:preReleaseBuild UP-TO-DATE
+> Task :paxsenixlyrics:preBuild UP-TO-DATE
+> Task :paxsenixlyrics:preReleaseBuild UP-TO-DATE
+> Task :musixmatchlyrics:mergeReleaseJniLibFolders
+> Task :paxsenixlyrics:mergeReleaseJniLibFolders
+> Task :musixmatchlyrics:mergeReleaseNativeLibs NO-SOURCE
+> Task :lrclib:mergeReleaseJniLibFolders
+> Task :lrclib:mergeReleaseNativeLibs NO-SOURCE
+> Task :paxsenixlyrics:mergeReleaseNativeLibs NO-SOURCE
+> Task :musixmatchlyrics:copyReleaseJniLibsProjectOnly
+> Task :shazamkit:preBuild UP-TO-DATE
+> Task :shazamkit:preReleaseBuild UP-TO-DATE
+> Task :paxsenixlyrics:copyReleaseJniLibsProjectOnly
+> Task :lrclib:copyReleaseJniLibsProjectOnly
+> Task :simpmusic:preBuild UP-TO-DATE
+> Task :spine:preBuild UP-TO-DATE
+> Task :simpmusic:preReleaseBuild UP-TO-DATE
+> Task :spine:preReleaseBuild UP-TO-DATE
+> Task :simpmusic:mergeReleaseJniLibFolders
+> Task :simpmusic:mergeReleaseNativeLibs NO-SOURCE
+> Task :spine:mergeReleaseJniLibFolders
+> Task :shazamkit:mergeReleaseJniLibFolders
+> Task :spine:mergeReleaseNativeLibs NO-SOURCE
+> Task :simpmusic:copyReleaseJniLibsProjectOnly
+> Task :spotify:preBuild UP-TO-DATE
+> Task :spotify:preReleaseBuild UP-TO-DATE
+> Task :shazamkit:mergeReleaseNativeLibs NO-SOURCE
+> Task :spine:copyReleaseJniLibsProjectOnly
+> Task :youlyplus:preBuild UP-TO-DATE
+> Task :youlyplus:preReleaseBuild UP-TO-DATE
+> Task :spotify:mergeReleaseJniLibFolders
+> Task :shazamkit:copyReleaseJniLibsProjectOnly
+> Task :spotify:mergeReleaseNativeLibs NO-SOURCE
+> Task :spotify:copyReleaseJniLibsProjectOnly
+> Task :artistvideo:prepareReleaseArtProfile
+> Task :youlyplus:mergeReleaseJniLibFolders
+> Task :youlyplus:mergeReleaseNativeLibs NO-SOURCE
+> Task :betterlyrics:prepareReleaseArtProfile
+> Task :youlyplus:copyReleaseJniLibsProjectOnly
+> Task :innertube:prepareReleaseArtProfile
+> Task :kugou:prepareReleaseArtProfile
+> Task :jiosaavn:prepareReleaseArtProfile
+> Task :lastfm:prepareReleaseArtProfile
+> Task :musixmatchlyrics:prepareReleaseArtProfile
+> Task :lrclib:prepareReleaseArtProfile
+> Task :paxsenixlyrics:prepareReleaseArtProfile
+> Task :shazamkit:prepareReleaseArtProfile
+> Task :simpmusic:prepareReleaseArtProfile
+> Task :spine:prepareReleaseArtProfile
+> Task :youlyplus:prepareReleaseArtProfile
+> Task :spotify:prepareReleaseArtProfile
+> Task :innertube:generateReleaseResources
+> Task :innertube:processReleaseNavigationResources
+> Task :innertube:packageReleaseResources
+> Task :innertube:javaPreCompileRelease
+> Task :kugou:generateReleaseResources
+> Task :kugou:packageReleaseResources
+> Task :kugou:processReleaseNavigationResources
+> Task :innertube:parseReleaseLocalResources
+> Task :innertube:generateReleaseRFile
+> Task :kugou:parseReleaseLocalResources
+> Task :kugou:generateReleaseRFile
+> Task :app:mergeUniversalGmsReleaseArtProfile
+> Task :app:expandUniversalGmsReleaseL8ArtProfileWildcards
+> Task :kugou:javaPreCompileRelease
+> Task :lrclib:generateReleaseResources
+> Task :lrclib:packageReleaseResources
+> Task :lrclib:processReleaseNavigationResources
+> Task :lrclib:parseReleaseLocalResources
+> Task :lrclib:generateReleaseRFile
+
+> Task :canvas:compileKotlin
+w: file:///home/runner/work/Ultrasonic-/Ultrasonic-/canvas/src/main/kotlin/com/ultrasonic/music/canvas/TidalCanvasProvider.kt:175:72 Unnecessary safe call on a non-null receiver of type 'JsonObject'.
+
+> Task :lrclib:compileReleaseKotlin
+> Task :canvas:compileJava NO-SOURCE
+> Task :kugou:compileReleaseKotlin
+> Task :canvas:classes UP-TO-DATE
+> Task :lrclib:javaPreCompileRelease
+> Task :lrclib:compileReleaseJavaWithJavac NO-SOURCE
+> Task :kugou:compileReleaseJavaWithJavac NO-SOURCE
+> Task :lrclib:mergeReleaseGeneratedProguardFiles
+> Task :kugou:mergeReleaseGeneratedProguardFiles
+> Task :lrclib:exportReleaseConsumerProguardFiles
+> Task :kugou:exportReleaseConsumerProguardFiles
+> Task :lastfm:processReleaseNavigationResources
+> Task :lastfm:generateReleaseResources
+> Task :lastfm:javaPreCompileRelease
+> Task :betterlyrics:generateReleaseResources
+> Task :lastfm:packageReleaseResources
+> Task :lastfm:parseReleaseLocalResources
+> Task :betterlyrics:packageReleaseResources
+> Task :betterlyrics:processReleaseNavigationResources
+> Task :canvas:jar
+> Task :lastfm:generateReleaseRFile
+> Task :betterlyrics:parseReleaseLocalResources
+> Task :lastfm:compileReleaseKotlin
+> Task :lastfm:compileReleaseJavaWithJavac NO-SOURCE
+> Task :lastfm:mergeReleaseGeneratedProguardFiles
+> Task :lastfm:exportReleaseConsumerProguardFiles
+> Task :betterlyrics:generateReleaseRFile
+> Task :vivimusiccanvas:compileKotlin
+> Task :vivimusiccanvas:compileJava NO-SOURCE
+> Task :vivimusiccanvas:classes UP-TO-DATE
+> Task :vivimusiccanvas:jar
+> Task :betterlyrics:javaPreCompileRelease
+> Task :paxsenixlyrics:generateReleaseResources
+> Task :paxsenixlyrics:packageReleaseResources
+> Task :paxsenixlyrics:processReleaseNavigationResources
+> Task :paxsenixlyrics:parseReleaseLocalResources
+> Task :paxsenixlyrics:generateReleaseRFile
+> Task :paxsenixlyrics:javaPreCompileRelease
+> Task :simpmusic:generateReleaseResources
+> Task :simpmusic:packageReleaseResources
+> Task :simpmusic:processReleaseNavigationResources
+> Task :simpmusic:parseReleaseLocalResources
+> Task :simpmusic:generateReleaseRFile
+> Task :applecanvas:compileKotlin
+> Task :applecanvas:compileJava NO-SOURCE
+> Task :applecanvas:classes UP-TO-DATE
+> Task :applecanvas:jar
+> Task :simpmusic:compileReleaseKotlin
+> Task :simpmusic:javaPreCompileRelease
+> Task :simpmusic:compileReleaseJavaWithJavac NO-SOURCE
+> Task :simpmusic:mergeReleaseGeneratedProguardFiles
+> Task :simpmusic:exportReleaseConsumerProguardFiles
+> Task :youlyplus:generateReleaseResources
+> Task :youlyplus:packageReleaseResources
+> Task :youlyplus:processReleaseNavigationResources
+> Task :app:mergeUniversalGmsReleaseNativeLibs
+> Task :youlyplus:parseReleaseLocalResources
+> Task :betterlyrics:compileReleaseKotlin
+> Task :youlyplus:generateReleaseRFile
+> Task :betterlyrics:compileReleaseJavaWithJavac NO-SOURCE
+> Task :betterlyrics:bundleLibCompileToJarRelease
+
+> Task :app:stripUniversalGmsReleaseDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libquickjs.so. Run with --info option to learn more.
+
+> Task :app:extractUniversalGmsReleaseNativeSymbolTables
+> Task :app:mergeUniversalGmsReleaseNativeDebugMetadata NO-SOURCE
+> Task :betterlyrics:mergeReleaseGeneratedProguardFiles
+> Task :betterlyrics:exportReleaseConsumerProguardFiles
+> Task :youlyplus:javaPreCompileRelease
+> Task :shazamkit:generateReleaseResources
+> Task :shazamkit:packageReleaseResources
+> Task :shazamkit:processReleaseNavigationResources
+> Task :shazamkit:parseReleaseLocalResources
+> Task :shazamkit:generateReleaseRFile
+> Task :youlyplus:compileReleaseKotlin
+> Task :youlyplus:compileReleaseJavaWithJavac NO-SOURCE
+> Task :youlyplus:mergeReleaseGeneratedProguardFiles
+> Task :youlyplus:exportReleaseConsumerProguardFiles
+> Task :shazamkit:javaPreCompileRelease
+> Task :artistvideo:generateReleaseResources
+> Task :artistvideo:packageReleaseResources
+> Task :artistvideo:processReleaseNavigationResources
+> Task :artistvideo:parseReleaseLocalResources
+> Task :paxsenixlyrics:compileReleaseKotlin
+> Task :paxsenixlyrics:compileReleaseJavaWithJavac NO-SOURCE
+> Task :paxsenixlyrics:mergeReleaseGeneratedProguardFiles
+> Task :paxsenixlyrics:exportReleaseConsumerProguardFiles
+> Task :artistvideo:javaPreCompileRelease
+> Task :musixmatchlyrics:generateReleaseResources
+> Task :musixmatchlyrics:packageReleaseResources
+> Task :musixmatchlyrics:processReleaseNavigationResources
+> Task :musixmatchlyrics:parseReleaseLocalResources
+> Task :musixmatchlyrics:generateReleaseRFile
+> Task :artistvideo:generateReleaseRFile
+> Task :shazamkit:compileReleaseKotlin
+> Task :shazamkit:compileReleaseJavaWithJavac NO-SOURCE
+> Task :shazamkit:mergeReleaseGeneratedProguardFiles
+> Task :shazamkit:exportReleaseConsumerProguardFiles
+> Task :musixmatchlyrics:javaPreCompileRelease
+> Task :jiosaavn:generateReleaseResources
+> Task :jiosaavn:packageReleaseResources
+> Task :jiosaavn:processReleaseNavigationResources
+> Task :jiosaavn:parseReleaseLocalResources
+> Task :innertube:compileReleaseKotlin
+> Task :jiosaavn:generateReleaseRFile
+> Task :musixmatchlyrics:compileReleaseKotlin
+> Task :musixmatchlyrics:compileReleaseJavaWithJavac NO-SOURCE
+> Task :musixmatchlyrics:mergeReleaseGeneratedProguardFiles
+> Task :musixmatchlyrics:exportReleaseConsumerProguardFiles
+> Task :jiosaavn:javaPreCompileRelease
+> Task :spotify:generateReleaseResources
+> Task :spotify:packageReleaseResources
+> Task :spotify:processReleaseNavigationResources
+> Task :spotify:parseReleaseLocalResources
+> Task :spotify:generateReleaseRFile
+> Task :jiosaavn:compileReleaseKotlin
+> Task :jiosaavn:compileReleaseJavaWithJavac NO-SOURCE
+> Task :jiosaavn:mergeReleaseGeneratedProguardFiles
+> Task :jiosaavn:exportReleaseConsumerProguardFiles
+> Task :spotify:javaPreCompileRelease
+> Task :spine:generateReleaseResources
+> Task :spine:packageReleaseResources
+> Task :spine:processReleaseNavigationResources
+> Task :spine:parseReleaseLocalResources
+> Task :spine:generateReleaseRFile
+> Task :artistvideo:compileReleaseKotlin
+> Task :artistvideo:compileReleaseJavaWithJavac NO-SOURCE
+> Task :artistvideo:mergeReleaseGeneratedProguardFiles
+> Task :artistvideo:exportReleaseConsumerProguardFiles
+> Task :spine:javaPreCompileRelease
+
+> Task :spine:compileReleaseKotlin
+w: file:///home/runner/work/Ultrasonic-/Ultrasonic-/spine/src/main/kotlin/com/music/spine/ModuleManager.kt:168:62 Unnecessary safe call on a non-null receiver of type 'String'.
+w: file:///home/runner/work/Ultrasonic-/Ultrasonic-/spine/src/main/kotlin/com/music/spine/QuickJsExecutor.kt:366:49 Unnecessary safe call on a non-null receiver of type 'ResponseBody'.
+
+> Task :spine:compileReleaseJavaWithJavac NO-SOURCE
+> Task :spine:mergeReleaseGeneratedProguardFiles
+> Task :spotify:compileReleaseKotlin
+> Task :spotify:compileReleaseJavaWithJavac NO-SOURCE
+> Task :spotify:mergeReleaseGeneratedProguardFiles
+> Task :spine:exportReleaseConsumerProguardFiles
+> Task :spotify:exportReleaseConsumerProguardFiles
+> Task :app:protobufDummy UP-TO-DATE
+> Task :app:extractGmsProto
+> Task :artistvideo:bundleLibRuntimeToJarRelease
+> Task :app:generateUniversalGmsReleaseBuildConfig
+> Task :artistvideo:processReleaseJavaRes
+> Task :betterlyrics:bundleLibRuntimeToJarRelease
+> Task :artistvideo:createFullJarRelease
+> Task :jiosaavn:bundleLibRuntimeToJarRelease
+> Task :betterlyrics:processReleaseJavaRes
+> Task :jiosaavn:processReleaseJavaRes
+> Task :betterlyrics:createFullJarRelease
+> Task :jiosaavn:createFullJarRelease
+> Task :kugou:processReleaseJavaRes
+> Task :kugou:bundleLibRuntimeToJarRelease
+> Task :kugou:createFullJarRelease
+> Task :lastfm:bundleLibRuntimeToJarRelease
+> Task :lastfm:processReleaseJavaRes
+> Task :lastfm:createFullJarRelease
+> Task :lrclib:bundleLibRuntimeToJarRelease
+> Task :lrclib:processReleaseJavaRes
+> Task :lrclib:createFullJarRelease
+> Task :musixmatchlyrics:bundleLibRuntimeToJarRelease
+> Task :musixmatchlyrics:processReleaseJavaRes
+> Task :musixmatchlyrics:createFullJarRelease
+> Task :paxsenixlyrics:bundleLibRuntimeToJarRelease
+> Task :paxsenixlyrics:processReleaseJavaRes
+> Task :paxsenixlyrics:createFullJarRelease
+> Task :app:checkUniversalGmsReleaseDuplicateClasses
+> Task :shazamkit:processReleaseJavaRes
+> Task :shazamkit:bundleLibRuntimeToJarRelease
+> Task :simpmusic:bundleLibRuntimeToJarRelease
+> Task :simpmusic:processReleaseJavaRes
+> Task :spine:bundleLibRuntimeToJarRelease
+> Task :shazamkit:createFullJarRelease
+> Task :simpmusic:createFullJarRelease
+> Task :spine:processReleaseJavaRes
+> Task :spotify:processReleaseJavaRes
+> Task :spotify:bundleLibRuntimeToJarRelease
+> Task :youlyplus:bundleLibRuntimeToJarRelease
+> Task :spine:createFullJarRelease
+> Task :spotify:createFullJarRelease
+> Task :app:extractReleaseProto
+> Task :app:extractProto
+> Task :app:extractUniversalGmsProto
+> Task :app:extractUniversalGmsReleaseProto
+> Task :youlyplus:processReleaseJavaRes
+> Task :youlyplus:createFullJarRelease
+> Task :app:extractUniversalProto
+> Task :app:mapUniversalGmsReleaseSourceSetPaths
+> Task :artistvideo:extractReleaseSupportedLocales
+> Task :betterlyrics:extractReleaseSupportedLocales
+> Task :innertube:extractReleaseSupportedLocales
+> Task :jiosaavn:extractReleaseSupportedLocales
+> Task :kugou:extractReleaseSupportedLocales
+> Task :lastfm:extractReleaseSupportedLocales
+> Task :lrclib:extractReleaseSupportedLocales
+> Task :paxsenixlyrics:extractReleaseSupportedLocales
+> Task :musixmatchlyrics:extractReleaseSupportedLocales
+> Task :shazamkit:extractReleaseSupportedLocales
+> Task :simpmusic:extractReleaseSupportedLocales
+> Task :app:extractUniversalGmsReleaseSupportedLocales
+> Task :spotify:extractReleaseSupportedLocales
+> Task :youlyplus:extractReleaseSupportedLocales
+> Task :spine:extractReleaseSupportedLocales
+> Task :app:generateUniversalGmsReleaseResources
+> Task :artistvideo:bundleLibCompileToJarRelease
+> Task :app:processUniversalGmsReleaseNavigationResources
+> Task :jiosaavn:bundleLibCompileToJarRelease
+> Task :lastfm:bundleLibCompileToJarRelease
+> Task :kugou:bundleLibCompileToJarRelease
+> Task :app:generateUniversalGmsReleaseLocaleConfig
+> Task :lrclib:bundleLibCompileToJarRelease
+> Task :musixmatchlyrics:bundleLibCompileToJarRelease
+> Task :paxsenixlyrics:bundleLibCompileToJarRelease
+> Task :shazamkit:bundleLibCompileToJarRelease
+> Task :simpmusic:bundleLibCompileToJarRelease
+> Task :spine:bundleLibCompileToJarRelease
+> Task :spotify:bundleLibCompileToJarRelease
+> Task :youlyplus:bundleLibCompileToJarRelease
+> Task :artistvideo:writeReleaseAarMetadata
+> Task :betterlyrics:writeReleaseAarMetadata
+> Task :innertube:writeReleaseAarMetadata
+> Task :jiosaavn:writeReleaseAarMetadata
+> Task :kugou:writeReleaseAarMetadata
+> Task :lastfm:writeReleaseAarMetadata
+> Task :lrclib:writeReleaseAarMetadata
+> Task :musixmatchlyrics:writeReleaseAarMetadata
+> Task :paxsenixlyrics:writeReleaseAarMetadata
+> Task :shazamkit:writeReleaseAarMetadata
+> Task :simpmusic:writeReleaseAarMetadata
+> Task :spine:writeReleaseAarMetadata
+> Task :spotify:writeReleaseAarMetadata
+> Task :youlyplus:writeReleaseAarMetadata
+> Task :app:javaPreCompileUniversalGmsRelease
+> Task :app:checkUniversalGmsReleaseAarMetadata FAILED
+> Task :app:compileUniversalGmsReleaseNavigationResources
+> Task :app:packageUniversalGmsReleaseResources
+
+> Task :innertube:compileReleaseKotlin
+w: file:///home/runner/work/Ultrasonic-/Ultrasonic-/innertube/src/main/kotlin/com/music/innertube/YouTube.kt:268:32 Unnecessary safe call on a non-null receiver of type 'Tabs.Tab.TabRenderer'.
+w: file:///home/runner/work/Ultrasonic-/Ultrasonic-/innertube/src/main/kotlin/com/music/innertube/YouTube.kt:285:32 Unnecessary safe call on a non-null receiver of type 'Tabs.Tab.TabRenderer'.
+w: file:///home/runner/work/Ultrasonic-/Ultrasonic-/innertube/src/main/kotlin/com/music/innertube/pages/RelatedPage.kt:119:58 Unnecessary safe call on a non-null receiver of type 'Runs'.
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1798182340129.json
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:checkUniversalGmsReleaseAarMetadata'.
+> A failure occurred while executing com.android.build.gradle.internal.tasks.CheckAarMetadataWorkAction
+   > 15 issues were found when checking AAR metadata:
+     
+       1.  Dependency 'io.coil-kt.coil3:coil-gif:3.7.0' requires libraries and applications that
+           depend on it to compile against version 37.1 or later of the
+           Android APIs.
+     
+           :app is currently compiled against android-37.0.
+     
+           Recommended action: Update this project to use a newer compileSdk
+           of at least 37.1, for example 37.
+     
+           Note that updating a library or application's compileSdk (which
+           allows newer APIs to be used) can be done separately from updating
+           targetSdk (which opts the app in to new runtime behavior) and
+           minSdk (which determines which devices the app can be installed
+           on).
+     
+       2.  Dependency 'io.coil-kt.coil3:coil-network-okhttp-android:3.7.0' requires libraries and applications that
+           depend on it to compile against version 37.1 or later of the
+           Android APIs.
+     
+           :app is currently compiled against android-37.0.
+     
+           Recommended action: Update this project to use a newer compileSdk
+           of at least 37.1, for example 37.
+     
+           Note that updating a library or application's compileSdk (which
+           allows newer APIs to be used) can be done separately from updating
+           targetSdk (which opts the app in to new runtime behavior) and
+           minSdk (which determines which devices the app can be installed
+           on).
+     
+       3.  Dependency 'io.coil-kt.coil3:coil-svg-android:3.7.0' requires libraries and applications that
+           depend on it to compile against version 37.1 or later of the
+           Android APIs.
+     
+           :app is currently compiled against android-37.0.
+     
+           Recommended action: Update this project to use a newer compileSdk
+           of at least 37.1, for example 37.
+     
+           Note that updating a library or application's compileSdk (which
+           allows newer APIs to be used) can be done separately from updating
+           targetSdk (which opts the app in to new runtime behavior) and
+           minSdk (which determines which devices the app can be installed
+           on).
+     
+       4.  Dependency 'io.coil-kt.coil3:coil-compose-android:3.7.0' requires libraries and applications that
+           depend on it to compile against version 37.1 or later of the
+           Android APIs.
+     
+           :app is currently compiled against android-37.0.
+     
+           Recommended action: Update this project to use a newer compileSdk
+           of at least 37.1, for example 37.
+     
+           Note that updating a library or application's compileSdk (which
+           allows newer APIs to be used) can be done separately from updating
+           targetSdk (which opts the app in to new runtime behavior) and
+           minSdk (which determines which devices the app can be installed
+           on).
+     
+       5.  Dependency 'io.coil-kt.coil3:coil-android:3.7.0' requires libraries and applications that
+           depend on it to compile against version 37.1 or later of the
+           Android APIs.
+     
+           :app is currently compiled against android-37.0.
+     
+           Recommended action: Update this project to use a newer compileSdk
+           of at least 37.1, for example 37.
+     
+           Note that updating a library or application's compileSdk (which
+           allows newer APIs to be used) can be done separately from updating
+           targetSdk (which opts the app in to new runtime behavior) and
+           minSdk (which determines which devices the app can be installed
+           on).
+     
+       6.  Dependency 'io.coil-kt.coil3:coil-compose-core-android:3.7.0' requires libraries and applications that
+           depend on it to compile against version 37.1 or later of the
+           Android APIs.
+     
+           :app is currently compiled against android-37.0.
+     
+           Recommended action: Update this project to use a newer compileSdk
+           of at least 37.1, for example 37.
+     
+           Note that updating a library or application's compileSdk (which
+           allows newer APIs to be used) can be done separately from updating
+           targetSdk (which opts the app in to new runtime behavior) and
+           minSdk (which determines which devices the app can be installed
+           on).
+     
+       7.  Dependency 'io.coil-kt.coil3:coil-network-core-android:3.7.0' requires libraries and applications that
+           depend on it to compile against version 37.1 or later of the
+           Android APIs.
+     
+           :app is currently compiled against android-37.0.
+     
+           Recommended action: Update this project to use a newer compileSdk
+           of at least 37.1, for example 37.
+     
+           Note that updating a library or application's compileSdk (which
+           allows newer APIs to be used) can be done separately from updating
+           targetSdk (which opts the app in to new runtime behavior) and
+           minSdk (which determines which devices the app can be installed
+           on).
+     
+       8.  Dependency 'io.coil-kt.coil3:coil-core-android:3.7.0' requires libraries and applications that
+           depend on it to compile against version 37.1 or later of the
+           Android APIs.
+     
+           :app is currently compiled against android-37.0.
+     
+           Recommended action: Update this project to use a newer compileSdk
+           of at least 37.1, for example 37.
+     
+           Note that updating a library or application's compileSdk (which
+           allows newer APIs to be used) can be done separately from updating
+           targetSdk (which opts the app in to new runtime behavior) and
+           minSdk (which determines which devices the app can be installed
+           on).
+     
+       9.  Dependency 'androidx.compose.animation:animation-graphics-android:1.13.0' requires libraries and applications that
+           depend on it to compile against version 37.1 or later of the
+           Android APIs.
+     
+           :app is currently compiled against android-37.0.
+     
+           Recommended action: Update this project to use a newer compileSdk
+           of at least 37.1, for example 37.
+     
+           Note that updating a library or application's compileSdk (which
+           allows newer APIs to be used) can be done separately from updating
+           targetSdk (which opts the app in to new runtime behavior) and
+           minSdk (which determines which devices the app can be installed
+           on).
+     
+      10.  Dependency 'androidx.compose.animation:animation-android:1.13.0' requires libraries and applications that
+           depend on it to compile against version 37.1 or later of the
+           Android APIs.
+     
+           :app is currently compiled against android-37.0.
+     
+           Recommended action: Update this project to use a newer compileSdk
+           of at least 37.1, for example 37.
+     
+           Note that updating a library or application's compileSdk (which
+           allows newer APIs to be used) can be done separately from updating
+           targetSdk (which opts the app in to new runtime behavior) and
+           minSdk (which determines which devices the app can be installed
+           on).
+     
+      11.  Dependency 'androidx.compose.foundation:foundation-layout-android:1.13.0' requires libraries and applications that
+           depend on it to compile against version 37.1 or later of the
+           Android APIs.
+     
+           :app is currently compiled against android-37.0.
+     
+           Recommended action: Update this project to use a newer compileSdk
+           of at least 37.1, for example 37.
+     
+           Note that updating a library or application's compileSdk (which
+           allows newer APIs to be used) can be done separately from updating
+           targetSdk (which opts the app in to new runtime behavior) and
+           minSdk (which determines which devices the app can be installed
+           on).
+     
+      12.  Dependency 'androidx.compose.foundation:foundation-android:1.13.0' requires libraries and applications that
+           depend on it to compile against version 37.1 or later of the
+           Android APIs.
+     
+           :app is currently compiled against android-37.0.
+     
+           Recommended action: Update this project to use a newer compileSdk
+           of at least 37.1, for example 37.
+     
+           Note that updating a library or application's compileSdk (which
+           allows newer APIs to be used) can be done separately from updating
+           targetSdk (which opts the app in to new runtime behavior) and
+           minSdk (which determines which devices the app can be installed
+           on).
+     
+      13.  Dependency 'androidx.compose.ui:ui-tooling-data-android:1.13.0' requires libraries and applications that
+           depend on it to compile against version 37.1 or later of the
+           Android APIs.
+     
+           :app is currently compiled against android-37.0.
+     
+           Recommended action: Update this project to use a newer compileSdk
+           of at least 37.1, for example 37.
+     
+           Note that updating a library or application's compileSdk (which
+           allows newer APIs to be used) can be done separately from updating
+           targetSdk (which opts the app in to new runtime behavior) and
+           minSdk (which determines which devices the app can be installed
+           on).
+     
+      14.  Dependency 'androidx.compose.ui:ui-android:1.13.0' requires libraries and applications that
+           depend on it to compile against version 37.1 or later of the
+           Android APIs.
+     
+           :app is currently compiled against android-37.0.
+     
+           Recommended action: Update this project to use a newer compileSdk
+           of at least 37.1, for example 37.
+     
+           Note that updating a library or application's compileSdk (which
+           allows newer APIs to be used) can be done separately from updating
+           targetSdk (which opts the app in to new runtime behavior) and
+           minSdk (which determines which devices the app can be installed
+           on).
+     
+      15.  Dependency 'androidx.compose.ui:ui-tooling-android:1.13.0' requires libraries and applications that
+           depend on it to compile against version 37.1 or later of the
+           Android APIs.
+     
+           :app is currently compiled against android-37.0.
+     
+           Recommended action: Update this project to use a newer compileSdk
+           of at least 37.1, for example 37.
+     
+           Note that updating a library or application's compileSdk (which
+           allows newer APIs to be used) can be done separately from updating
+           targetSdk (which opts the app in to new runtime behavior) and
+           minSdk (which determines which devices the app can be installed
+           on).
+
+* Try:
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+* Exception is:
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':app:checkUniversalGmsReleaseAarMetadata'.
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteActionsTaskExecuter.java:135)
+	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:288)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:133)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:121)
+	at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecuter.execute(ProblemsTaskPathTrackingTaskExecuter.java:41)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+	at org.gradle.execution.plan.DefaultNodeExecutor.executeLocalTaskNode(DefaultNodeExecutor.java:55)
+	at org.gradle.execution.plan.DefaultNodeExecutor.execute(DefaultNodeExecutor.java:34)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:355)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:343)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:339)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:84)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:339)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:328)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+Caused by: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionException: A failure occurred while executing com.android.build.gradle.internal.tasks.CheckAarMetadataWorkAction
+	at org.gradle.workers.internal.DefaultWorkerExecutor$WorkItemExecution.waitForCompletion(DefaultWorkerExecutor.java:289)
+	at org.gradle.internal.work.DefaultAsyncWorkTracker.lambda$waitForItemsAndGatherFailures$2(DefaultAsyncWorkTracker.java:130)
+	at org.gradle.internal.Factories$1.create(Factories.java:30)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.lambda$withoutLocks$2(DefaultWorkerLeaseService.java:350)
+	at org.gradle.internal.work.ResourceLockStatistics$1.measure(ResourceLockStatistics.java:43)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withoutLocks(DefaultWorkerLeaseService.java:348)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withoutLocks(DefaultWorkerLeaseService.java:332)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withoutLock(DefaultWorkerLeaseService.java:337)
+	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForItemsAndGatherFailures(DefaultAsyncWorkTracker.java:126)
+	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForItemsAndGatherFailures(DefaultAsyncWorkTracker.java:92)
+	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForAll(DefaultAsyncWorkTracker.java:78)
+	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForCompletion(DefaultAsyncWorkTracker.java:66)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:267)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:30)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:27)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:48)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:244)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:227)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:210)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:176)
+	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:167)
+	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:47)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:137)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:134)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:134)
+	at org.gradle.internal.execution.steps.ExecuteStep$Mutable.execute(ExecuteStep.java:80)
+	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:42)
+	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:75)
+	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:51)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:29)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutable(RemovePreviousOutputsStep.java:67)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutable(RemovePreviousOutputsStep.java:39)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:42)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:24)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:69)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:46)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable(ResolveInputChangesStep.java:39)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable(ResolveInputChangesStep.java:28)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:189)
+	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildCacheStep.java:76)
+	at org.gradle.internal.Either$Right.fold(Either.java:176)
+	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:74)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:49)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable(StoreExecutionStateStep.java:46)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable(StoreExecutionStateStep.java:35)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:75)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:35)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+	at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.executeDelegate(ResolveMutableCachingStateStep.java:70)
+	at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.executeDelegate(ResolveMutableCachingStateStep.java:32)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:69)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:37)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(ResolveChangesStep.java:63)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(ResolveChangesStep.java:34)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(ValidateStep.java:79)
+	at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(ValidateStep.java:65)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:99)
+	at org.gradle.internal.execution.steps.ValidateStep$Mutable.execute(ValidateStep.java:65)
+	at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep.executeMutable(CaptureMutableStateBeforeExecutionStep.java:86)
+	at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep.execute(CaptureMutableStateBeforeExecutionStep.java:65)
+	at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep.execute(CaptureMutableStateBeforeExecutionStep.java:45)
+	at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeWithNonEmptySources(SkipEmptyMutableWorkStep.java:210)
+	at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutable(SkipEmptyMutableWorkStep.java:85)
+	at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutable(SkipEmptyMutableWorkStep.java:53)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.executeMutable(LoadPreviousExecutionStateStep.java:36)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.executeMutable(LoadPreviousExecutionStateStep.java:23)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(HandleStaleOutputsStep.java:77)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(HandleStaleOutputsStep.java:43)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$executeMutable$0(AssignMutableWorkspaceStep.java:34)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:305)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMutable(AssignMutableWorkspaceStep.java:30)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMutable(AssignMutableWorkspaceStep.java:21)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:40)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:23)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:39)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:46)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:56)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:38)
+	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:68)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:132)
+	... 30 more
+Caused by: java.lang.RuntimeException: 15 issues were found when checking AAR metadata:
+
+  1.  Dependency 'io.coil-kt.coil3:coil-gif:3.7.0' requires libraries and applications that
+      depend on it to compile against version 37.1 or later of the
+      Android APIs.
+
+      :app is currently compiled against android-37.0.
+
+      Recommended action: Update this project to use a newer compileSdk
+      of at least 37.1, for example 37.
+
+      Note that updating a library or application's compileSdk (which
+      allows newer APIs to be used) can be done separately from updating
+      targetSdk (which opts the app in to new runtime behavior) and
+      minSdk (which determines which devices the app can be installed
+      on).
+
+  2.  Dependency 'io.coil-kt.coil3:coil-network-okhttp-android:3.7.0' requires libraries and applications that
+      depend on it to compile against version 37.1 or later of the
+      Android APIs.
+
+      :app is currently compiled against android-37.0.
+
+      Recommended action: Update this project to use a newer compileSdk
+      of at least 37.1, for example 37.
+
+      Note that updating a library or application's compileSdk (which
+      allows newer APIs to be used) can be done separately from updating
+      targetSdk (which opts the app in to new runtime behavior) and
+      minSdk (which determines which devices the app can be installed
+      on).
+
+  3.  Dependency 'io.coil-kt.coil3:coil-svg-android:3.7.0' requires libraries and applications that
+      depend on it to compile against version 37.1 or later of the
+      Android APIs.
+
+      :app is currently compiled against android-37.0.
+
+      Recommended action: Update this project to use a newer compileSdk
+      of at least 37.1, for example 37.
+
+      Note that updating a library or application's compileSdk (which
+      allows newer APIs to be used) can be done separately from updating
+      targetSdk (which opts the app in to new runtime behavior) and
+      minSdk (which determines which devices the app can be installed
+      on).
+
+  4.  Dependency 'io.coil-kt.coil3:coil-compose-android:3.7.0' requires libraries and applications that
+      depend on it to compile against version 37.1 or later of the
+      Android APIs.
+
+      :app is currently compiled against android-37.0.
+
+      Recommended action: Update this project to use a newer compileSdk
+      of at least 37.1, for example 37.
+
+      Note that updating a library or application's compileSdk (which
+      allows newer APIs to be used) can be done separately from updating
+      targetSdk (which opts the app in to new runtime behavior) and
+      minSdk (which determines which devices the app can be installed
+      on).
+
+  5.  Dependency 'io.coil-kt.coil3:coil-android:3.7.0' requires libraries and applications that
+      depend on it to compile against version 37.1 or later of the
+      Android APIs.
+
+      :app is currently compiled against android-37.0.
+
+      Recommended action: Update this project to use a newer compileSdk
+      of at least 37.1, for example 37.
+
+      Note that updating a library or application's compileSdk (which
+      allows newer APIs to be used) can be done separately from updating
+      targetSdk (which opts the app in to new runtime behavior) and
+      minSdk (which determines which devices the app can be installed
+      on).
+
+  6.  Dependency 'io.coil-kt.coil3:coil-compose-core-android:3.7.0' requires libraries and applications that
+      depend on it to compile against version 37.1 or later of the
+      Android APIs.
+
+      :app is currently compiled against android-37.0.
+
+      Recommended action: Update this project to use a newer compileSdk
+      of at least 37.1, for example 37.
+
+      Note that updating a library or application's compileSdk (which
+      allows newer APIs to be used) can be done separately from updating
+      targetSdk (which opts the app in to new runtime behavior) and
+      minSdk (which determines which devices the app can be installed
+      on).
+
+  7.  Dependency 'io.coil-kt.coil3:coil-network-core-android:3.7.0' requires libraries and applications that
+      depend on it to compile against version 37.1 or later of the
+      Android APIs.
+
+      :app is currently compiled against android-37.0.
+
+      Recommended action: Update this project to use a newer compileSdk
+      of at least 37.1, for example 37.
+
+      Note that updating a library or application's compileSdk (which
+      allows newer APIs to be used) can be done separately from updating
+      targetSdk (which opts the app in to new runtime behavior) and
+      minSdk (which determines which devices the app can be installed
+      on).
+
+  8.  Dependency 'io.coil-kt.coil3:coil-core-android:3.7.0' requires libraries and applications that
+      depend on it to compile against version 37.1 or later of the
+      Android APIs.
+
+      :app is currently compiled against android-37.0.
+
+      Recommended action: Update this project to use a newer compileSdk
+      of at least 37.1, for example 37.
+
+      Note that updating a library or application's compileSdk (which
+      allows newer APIs to be used) can be done separately from updating
+      targetSdk (which opts the app in to new runtime behavior) and
+      minSdk (which determines which devices the app can be installed
+      on).
+
+  9.  Dependency 'androidx.compose.animation:animation-graphics-android:1.13.0' requires libraries and applications that
+      depend on it to compile against version 37.1 or later of the
+      Android APIs.
+
+      :app is currently compiled against android-37.0.
+
+      Recommended action: Update this project to use a newer compileSdk
+      of at least 37.1, for example 37.
+
+      Note that updating a library or application's compileSdk (which
+      allows newer APIs to be used) can be done separately from updating
+      targetSdk (which opts the app in to new runtime behavior) and
+      minSdk (which determines which devices the app can be installed
+      on).
+
+ 10.  Dependency 'androidx.compose.animation:animation-android:1.13.0' requires libraries and applications that
+      depend on it to compile against version 37.1 or later of the
+      Android APIs.
+
+      :app is currently compiled against android-37.0.
+
+      Recommended action: Update this project to use a newer compileSdk
+      of at least 37.1, for example 37.
+
+      Note that updating a library or application's compileSdk (which
+      allows newer APIs to be used) can be done separately from updating
+      targetSdk (which opts the app in to new runtime behavior) and
+      minSdk (which determines which devices the app can be installed
+      on).
+
+ 11.  Dependency 'androidx.compose.foundation:foundation-layout-android:1.13.0' requires libraries and applications that
+      depend on it to compile against version 37.1 or later of the
+      Android APIs.
+
+      :app is currently compiled against android-37.0.
+
+      Recommended action: Update this project to use a newer compileSdk
+      of at least 37.1, for example 37.
+
+      Note that updating a library or application's compileSdk (which
+      allows newer APIs to be used) can be done separately from updating
+      targetSdk (which opts the app in to new runtime behavior) and
+      minSdk (which determines which devices the app can be installed
+      on).
+
+ 12.  Dependency 'androidx.compose.foundation:foundation-android:1.13.0' requires libraries and applications that
+      depend on it to compile against version 37.1 or later of the
+      Android APIs.
+
+      :app is currently compiled against android-37.0.
+
+      Recommended action: Update this project to use a newer compileSdk
+      of at least 37.1, for example 37.
+
+      Note that updating a library or application's compileSdk (which
+      allows newer APIs to be used) can be done separately from updating
+      targetSdk (which opts the app in to new runtime behavior) and
+      minSdk (which determines which devices the app can be installed
+      on).
+
+ 13.  Dependency 'androidx.compose.ui:ui-tooling-data-android:1.13.0' requires libraries and applications that
+      depend on it to compile against version 37.1 or later of the
+      Android APIs.
+
+      :app is currently compiled against android-37.0.
+
+      Recommended action: Update this project to use a newer compileSdk
+      of at least 37.1, for example 37.
+
+      Note that updating a library or application's compileSdk (which
+      allows newer APIs to be used) can be done separately from updating
+      targetSdk (which opts the app in to new runtime behavior) and
+      minSdk (which determines which devices the app can be installed
+      on).
+
+ 14.  Dependency 'androidx.compose.ui:ui-android:1.13.0' requires libraries and applications that
+      depend on it to compile against version 37.1 or later of the
+      Android APIs.
+
+      :app is currently compiled against android-37.0.
+
+      Recommended action: Update this project to use a newer compileSdk
+      of at least 37.1, for example 37.
+
+      Note that updating a library or application's compileSdk (which
+      allows newer APIs to be used) can be done separately from updating
+      targetSdk (which opts the app in to new runtime behavior) and
+      minSdk (which determines which devices the app can be installed
+      on).
+
+ 15.  Dependency 'androidx.compose.ui:ui-tooling-android:1.13.0' requires libraries and applications that
+      depend on it to compile against version 37.1 or later of the
+      Android APIs.
+
+      :app is currently compiled against android-37.0.
+
+      Recommended action: Update this project to use a newer compileSdk
+      of at least 37.1, for example 37.
+
+      Note that updating a library or application's compileSdk (which
+      allows newer APIs to be used) can be done separately from updating
+      targetSdk (which opts the app in to new runtime behavior) and
+      minSdk (which determines which devices the app can be installed
+      on).
+	at com.android.build.gradle.internal.tasks.CheckAarMetadataWorkAction.execute(CheckAarMetadataTask.kt:251)
+	at org.gradle.workers.internal.DefaultWorkerServer.execute(DefaultWorkerServer.java:68)
+	at org.gradle.workers.internal.NoIsolationWorkerFactory$1$1.create(NoIsolationWorkerFactory.java:64)
+	at org.gradle.workers.internal.NoIsolationWorkerFactory$1$1.create(NoIsolationWorkerFactory.java:61)
+	at org.gradle.internal.classloader.ClassLoaderUtils.executeInClassloader(ClassLoaderUtils.java:102)
+	at org.gradle.workers.internal.NoIsolationWorkerFactory$1.lambda$execute$0(NoIsolationWorkerFactory.java:61)
+	at org.gradle.workers.internal.AbstractWorker$1.call(AbstractWorker.java:44)
+	at org.gradle.workers.internal.AbstractWorker$1.call(AbstractWorker.java:41)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+	at org.gradle.workers.internal.AbstractWorker.executeWrappedInBuildOperation(AbstractWorker.java:41)
+	at org.gradle.workers.internal.NoIsolationWorkerFactory$1.execute(NoIsolationWorkerFactory.java:58)
+	at org.gradle.workers.internal.DefaultWorkerExecutor.lambda$submitWork$0(DefaultWorkerExecutor.java:176)
+	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.runExecution(DefaultConditionalExecutionQueue.java:194)
+	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.access$700(DefaultConditionalExecutionQueue.java:127)
+	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner$1.run(DefaultConditionalExecutionQueue.java:169)
+	at org.gradle.internal.Factories$1.create(Factories.java:30)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.lambda$withLocksAcquired$0(DefaultWorkerLeaseService.java:275)
+	at org.gradle.internal.work.ResourceLockStatistics$1.measure(ResourceLockStatistics.java:43)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocksAcquired(DefaultWorkerLeaseService.java:273)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:265)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:128)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:133)
+	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.runBatch(DefaultConditionalExecutionQueue.java:164)
+	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.run(DefaultConditionalExecutionQueue.java:133)
+	... 2 more
+
+
+BUILD FAILED in 2m 57s
+275 actionable tasks: 275 executed
+Configuration cache entry stored.
