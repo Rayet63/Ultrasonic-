@@ -1,6 +1,4 @@
 <div align="center">
-<img src="assets/banner.png" alt="Ultrasonic — modern Android music player" width="100%">
-
 # Ultrasonic
 
 **A modern, open-source Android music player — YouTube Music streaming, local library, synced lyrics, Liquid Glass UI, widgets, and AI-powered tools.**
